@@ -1,0 +1,20 @@
+# Ignore Eclipse metadata
+.metadata/
+*/.metadata/
+
+# Ignore Maven/Gradle build directories
+target/
+*/target/
+build/
+*/build/
+
+# Ignore dependency path caches
+.factorypath
+
+# Ignore logs
+logs/
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
